@@ -1,3 +1,4 @@
 Staging area: A preparation area where you choose which file changes will go into your next commit.
 Why .gitignore matters: It keeps temporary files, logs, and secret passwords out of Git so they are never tracked or leaked.
 Why teams use branches: Branches let multiple team members work on different features safely without breaking the main code.
+GitHub repository: https://github.com/Ibrahim-Mohal/navbot_final.git
