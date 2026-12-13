@@ -17,3 +17,4 @@ if [ "$failures" -eq 0 ]; then
 else
   exit 1
 fi
+# Status check added
